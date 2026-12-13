@@ -24,8 +24,10 @@ or `windows\speed.bat` for Nantiro-150M on Windows). Full details, dates and tes
 
 - **[Nantiro-150M-5.6B](https://huggingface.co/Nantiro/Nantiro-150M-5.6B)**: our own chat model, trained from
   scratch on 5.6B tokens. Mac (Apple silicon) and Windows (Intel) launchers.
+  Code and releases: [Nantiro/nantiro-150m](https://github.com/Nantiro/nantiro-150m)
 - **[BitNet b1.58 2B4T on the Nantiro engine](https://huggingface.co/namanvr/bitnet-b1.58-2B-4T-nantiro-engine)**:
   Microsoft's model, unchanged weights, on our engine. Mac (Apple M2 or newer).
+  Tests, float64 reference and releases: [Nantiro/bitnet-b1.58-2b-engine](https://github.com/Nantiro/bitnet-b1.58-2b-engine)
 
 | Device | Launcher |
 |---|---|
